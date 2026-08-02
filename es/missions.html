@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Misiones | MissionsMexico</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navLinks.classList.toggle('active');
+    });
+
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+
+    document.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+
+    navLinks.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+
+});
+</script>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="images/missionsmexicofavicon.png" alt="Logo de MissionsMexico">
+        <span class="logo-wordmark">Missions<span class="accent">Mexico</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menú">
+            &#9776;
+    </button>
+
+<div class="nav-links">
+    <a href="index.html#about">Nosotros</a>
+    <a href="index.html#ministries">Ministerios</a>
+    <a href="index.html#contact">Contacto</a>
+</div>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero ministry-hero">
+
+<div class="hero-content">
+
+<h1>Misiones</h1>
+
+<p>
+Llevando el Evangelio de Jesucristo a las naciones.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTENT -->
+
+<section>
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img src="images/City Dump Ladies .jpg" alt="Equipo de MissionsMexico">
+
+</div>
+
+<div class="about-text">
+
+<h3>Nuestra Misión</h3>
+
+<p>
+Estamos comprometidos a llevar el Evangelio más allá de las comunidades locales,
+alcanzando diferentes regiones y naciones con el mensaje de Cristo.
+</p>
+
+<p>
+Nuestra visión es tener un impacto global por medio del evangelismo,
+el discipulado y la plantación de iglesias.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- VISION SECTION -->
+
+<section>
+
+<div class="container">
+
+<div class="section-header">
+
+<h2>Nuestra Visión</h2>
+
+<p>
+Ver vidas transformadas y naciones impactadas por el Evangelio.
+</p>
+
+</div>
+
+<div class="about-text" style="text-align:center; max-width:800px; margin:auto;">
+
+<p>
+Creemos que la Gran Comisión nos llama a ir más allá de las fronteras,
+servir a comunidades alrededor del mundo y formar líderes que lleven el mensaje de Jesucristo.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 MissionsMexico. Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>

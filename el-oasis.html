@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel ="icon" type = "images/png" href = "images/missionsmexicofavicon.png">
+    <title>El Oasis Church | MissionsMexico</title>
+
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navLinks.classList.toggle('active');
+    });
+
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+
+    document.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+
+    navLinks.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+
+});
+</script>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/missionsmexicofavicon.png" alt="Missions Mexico Logo">
+            <span class="logo-wordmark">Missions<span class="accent">Mexico</span></span>
+        </a>
+
+        <button class="hamburger" aria-label="Menu">
+            &#9776;
+        </button>
+
+        <div class="nav-links">
+
+            <a href="index.html#about">About</a>
+
+            <a href="index.html#ministries">Ministries</a>
+
+            <a href="index.html#contact">Contact</a>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero ministry-hero">
+
+    <div class="hero-content">
+
+        <h1>El Oasis Church</h1>
+
+        <p>
+            A place of worship, restoration,
+            discipleship, and community.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section>
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <img src="images/DSC01873.JPG" alt="El Oasis Church">
+
+            </div>
+
+            <div class="about-text">
+
+                <h3>About El Oasis</h3>
+
+                <p>
+                    El Oasis Church exists to preach the Gospel,
+                    disciple believers, and bring hope to the community
+                    through the love of Jesus Christ.
+                </p>
+
+                <p>
+                    Our mission is to create a welcoming environment
+                    where people can grow spiritually, build strong
+                    relationships, and encounter God.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICE TIMES -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <h2>Service Times</h2>
+
+            <p>
+                Join us for worship and fellowship.
+            </p>
+
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="service-times">
+
+                <h3>Weekly Schedule</h3>
+
+                <p>Sunday Worship — 11:00 AM</p>
+
+                <p>Monday Women´s Prayer — 8:00 PM</p>
+                
+                <p>Tuesday Bible Study — 8:30 PM</p>
+
+                <p>Wednesday Bible Study — 7:00 PM</p>
+
+                <p>Thursday Leadership Training — 7:00 PM</p>
+
+                <p>Saturday Bible Study — 10:00AM</p>
+
+            </div>
+
+            <div class="contact-info">
+
+                <h3>Visit Us</h3>
+
+                <p>📍 San Miguel de Allende, Guanajuato, Mexico</p>
+
+                <p>✉️ missionsmexico.sma@gmail.com</p>
+
+                <p> 📞 Spanish: +52 461 150 0615</p>
+
+                <p> 📞 English: +52 415 115 6762</p>
+
+                <p>⛪ Sundays — 11:00 AM</p>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/pjdriscoll.mx" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.instagram.com/eloasiscomunidad/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.youtube.com/@jbldriscoll" target="_blank" rel="noopener noreferrer">YouTube</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <h2>Gallery</h2>
+
+            <p>
+                Moments from worship, fellowship,
+                and ministry.
+            </p>
+
+        </div>
+
+        <div class="ministry-grid">
+
+            <div class="ministry-card">
+
+                <img src="images/Alex.jpg">
+
+            </div>
+
+            <div class="ministry-card">
+
+                <img src="images/DSC02043.JPG">
+
+            </div>
+
+            <div class="ministry-card">
+
+                <img src="images/DSC02024.JPG">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 MissionsMexico. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

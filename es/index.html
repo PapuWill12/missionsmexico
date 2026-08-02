@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MissionsMexico</title>
+
+    <!--Favicon-->
+    <link rel ="icon" type="images/png" href = "images/missionsmexicofavicon.png">
+    <link rel = "stylesheet" href="style.css">
+
+
+     <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <meta name="description" content="MissionsMexico está dedicado al evangelismo, el discipulado, la restauración y el alcance comunitario a través de Jesucristo.">
+
+    <meta name="keywords" content="iglesia, misiones, evangelismo, discipulado, San Miguel de Allende, MissionsMexico">
+
+    <meta name="author" content="MissionsMexico">
+
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navLinks.classList.toggle('active');
+    });
+
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+
+    document.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+
+    navLinks.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+
+});
+</script>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+
+    <div class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="images/missionsmexicofavicon.png" alt="Missions Mexico Logo">
+            <span class="logo-wordmark">Missions<span class="accent">Mexico</span></span>
+        </a>
+
+        <button class="hamburger" aria-label="Menu">
+            &#9776;
+        </button>
+
+        <div class="nav-links">
+
+            <a href="index.html#about">Nosotros</a>
+            <a href="index.html#ministries">Ministerios</a>
+            <a href="index.html#contact">Contacto</a>
+            <a class="language-button" href="../index.html">
+                🇺🇸 English
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>MissionsMexico</h1>
+
+        <p>
+            Alcanzando comunidades a través del evangelismo,
+            la restauración, el discipulado y el amor de Cristo.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="primary-btn">Conócenos</a>
+            <a href="#ministries" class="secondary-btn">Nuestros Ministerios</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Nosotros</h2>
+            <p>
+                MissionsMexico existe para compartir el Evangelio,
+                restaurar vidas, discipular creyentes y servir a las comunidades.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-image">
+                <img src="images/PraiseTeam.jpeg" alt="Equipo de MissionsMexico">
+            </div>
+
+            <div class="about-text">
+
+                <h3>Nuestra Visión</h3>
+
+                <p>
+                    Estamos comprometidos a traer esperanza, sanación,
+                    y restauración a través de un ministerio centrado en Cristo.
+                </p>
+
+                <p>
+                    Nuestra misión es levantar líderes, fortalecer familias,
+                    e impactar comunidades.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MINISTRIES -->
+<section id="ministries">
+
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Nuestros Ministerios</h2>
+            <p>Serviendo comunidades a través de un ministerio centrado en Cristo.</p>
+        </div>
+
+        <div class="ministry-grid">
+
+            <div class="ministry-card">
+                <img src="images/church.jpeg">
+                <div class="card-content">
+                    <h3>La Iglesia Oasis</h3>
+                    <p>Adoración, discipulado y comunión.</p>
+                    <a class="card-btn" href="el-oasis.html">Más información →</a>
+                </div>
+            </div>
+
+            <div class="ministry-card">
+                <img src="images/childrens-ministry-pic.jpeg">
+                <div class="card-content">
+                    <h3>Ministerio Infantil</h3>
+                    <p>Enseñando la Palabra de Dios a los niños.</p>
+                    <a class="card-btn" href="childrens-ministry.html">Más información →</a>
+                </div>
+            </div>
+
+            <div class="ministry-card">
+                <img src="images/evangelism-ministry-pic.jpeg">
+                <div class="card-content">
+                    <h3>Evangelismo</h3>
+                    <p>Alcance comunitario y proclamación del Evangelio.</p>
+                    <a class="card-btn" href="evangelism.html">Más información →</a>
+                </div>
+            </div>
+
+            <div class="ministry-card">
+                <img src="images/LeadershipTn.jpeg">
+                <div class="card-content">
+                    <h3>Entrenamiento en Liderazgo</h3>
+                    <p>Formando discípulos y líderes.</p>
+                    <a class="card-btn" href="leadership-training.html">Más información →</a>
+                </div>
+            </div>
+
+            <div class="ministry-card">
+                <img src="images/Rehab 2.jpeg">
+                <div class="card-content">
+                    <h3>Centros de Rehabilitación</h3>
+                    <p>Programas de restauración y sanación.</p>
+                    <a class="card-btn" href="rehab-centers.html">Más información →</a>
+                </div>
+            </div>
+
+            <div class="ministry-card">
+                <img src="images/missions-ministry-pic.jpeg">
+                <div class="card-content">
+                    <h3>Misiones</h3>
+                    <p>Alcanzando naciones con el Evangelio.</p>
+                    <a class="card-btn" href="missions.html">Más información →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <h2>Contáctanos</h2>
+
+            <p>
+                Nos encantaría conocerte.
+            </p>
+
+        </div>
+
+        <div class="contact-wrapper">
+
+            <!-- CONTACT INFO -->
+
+            <div class="contact-info">
+
+                <h3>MissionsMexico</h3>
+
+                <p>📍 San Miguel de Allende, Guanajuato, Mexico</p>
+
+                <p>✉️ missionsmexico.sma@gmail.com</p>
+
+                <p> 📞 Español: +52 461 150 0615</p>
+
+                <p> 📞 Inglés: +52 415 115 6762</p>
+
+                <p>⛪ Domingos — 11:00 AM</p>
+
+                <p></p>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/pjdriscoll.mx" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.instagram.com/eloasiscomunidad/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.youtube.com/@jbldriscoll" target="_blank" rel="noopener noreferrer">YouTube</a>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE TIMES -->
+
+            <div class="service-times">
+
+                <h3>Horarios de Servicio</h3>
+
+                <p>Domingo - Servicio de Adoración — 11:00 AM</p>
+
+                <p>Lunes - Oración de Mujeres — 8:00 PM</p>
+
+                <p>Martes - Estudio Bíblico por WhatsApp — 8:30 PM</p>
+
+                <p>Miércoles - Estudio Bíblico — 7:00 PM</p>
+
+                <p>Jueves - Capacitación de Líderes — 7:00 PM</p>
+
+                <p>Sábado - Estudio Bíblico — 10:00 AM</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- WHATSAPP FLOAT BUTTON -->
+    <a
+        href="https://wa.me/524151156762"
+        class="whatsapp-button"
+        target="_blank"
+        aria-label="Contáctanos por WhatsApp"
+    >
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="white" viewBox="0 0 24 24">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .15 5.35.15 11.92c0 2.1.55 4.15 1.6 5.95L0 24l6.3-1.66a11.9 11.9 0 0 0 5.76 1.47h.01c6.56 0 11.91-5.35 11.91-11.92 0-3.18-1.24-6.17-3.46-8.41zM12.06 21.8a9.9 9.9 0 0 1-5.05-1.37l-.36-.21-3.74.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.53-5.26c0-5.45 4.44-9.89 9.92-9.89 2.65 0 5.13 1.03 7 2.91a9.84 9.84 0 0 1 2.92 7c0 5.46-4.44 9.89-9.92 9.89zm5.46-7.45c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.08-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.67-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.94-2.24-.25-.6-.5-.52-.68-.53h-.58c-.2 0-.53.08-.81.38-.28.3-1.07 1.05-1.07 2.56 0 1.5 1.1 2.96 1.26 3.17.15.2 2.14 3.27 5.18 4.58.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+    </a>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 MissionsMexico. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

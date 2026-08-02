@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel ="icon" type = "images/png" href = "images/missionsmexicofavicon.png">
+<title>Centros de Rehabilitación | MissionsMexico</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navLinks.classList.toggle('active');
+    });
+
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+
+    document.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+
+    navLinks.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+
+});
+</script>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="images/missionsmexicofavicon.png" alt="Logo de MissionsMexico">
+        <span class="logo-wordmark">Missions<span class="accent">Mexico</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menú">
+            &#9776;
+    </button>
+
+<div class="nav-links">
+    <a href="index.html#about">Nosotros</a>
+    <a href="index.html#ministries">Ministerios</a>
+    <a href="index.html#contact">Contacto</a>
+</div>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero ministry-hero">
+
+<div class="hero-content">
+
+<h1>Centros de Rehabilitación</h1>
+
+<p>
+Restauración, sanidad y transformación por medio de Cristo.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTENT -->
+
+<section>
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img src="images/rehab-2.0.jpg" alt="Centro de Rehabilitación">
+
+</div>
+
+<div class="about-text">
+
+<h3>Nuestra Misión</h3>
+
+<p>
+Ayudamos a las personas a superar las adicciones, los traumas
+y el quebrantamiento mediante la guía espiritual y programas de recuperación.
+</p>
+
+<p>
+Nuestro objetivo es la restauración integral: mente, cuerpo y espíritu.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 MissionsMexico. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
